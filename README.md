@@ -2,6 +2,10 @@
 
 A workplace application for an energy analyst to review consumption, prioritise inspections, assign an owner, record findings and export an audited management report. Python, Polars, FastAPI and PostgreSQL; a responsive browser workspace is included.
 
+![Meter operations workspace](evidence/desktop.png)
+
+[Verified deployment run](https://github.com/AlDSChriSOB/Smart-Meter-Operations-Manager/actions/runs/46806445403): 15 PostgreSQL tests passed, desktop/mobile browser workflow and restart persistence passed. `VERIFICATION.json` identifies the tested application commit.
+
 ## Run the application
 
 ```bash

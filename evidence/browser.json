@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "real_meter_drilldown": true,
+  "assigned_to_completed_workflow": true,
+  "audit_export": true,
+  "rule_changes": true,
+  "desktop_and_mobile": true,
+  "browser_errors": []
+}

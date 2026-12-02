@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "http_authentication": true,
+  "real_readings": 31872,
+  "meters": 12,
+  "idempotent_import": true,
+  "persistence_after_restart": true
+}
